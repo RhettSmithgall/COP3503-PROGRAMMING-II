@@ -1,0 +1,10 @@
+Log: 01/05/2024 03:27:05 Loading Employee Data 
+Log: 01/05/2024 03:27:05 Loading Ticket Data 
+Log: 01/05/2024 03:27:05 Loading Ticket Data 
+Log: 01/05/2024 03:27:05 Writing Work Order Data to File 
+Log: 01/05/2024 03:27:05 Work Orders created. Program Exiting 
+Log: 04/27/2026 20:23:31 Loading Employee Data 
+Log: 04/27/2026 20:23:31 Loading Ticket Data 
+Log: 04/27/2026 20:23:31 Loading Ticket Data 
+Log: 04/27/2026 20:23:31 Writing Work Order Data to File 
+Log: 04/27/2026 20:23:31 Work Orders created. Program Exiting 
